@@ -8,19 +8,10 @@ https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
 #EXTINF:-1 group-title="islamic" tvg-logo="https://i.ibb.co/JW4BzGV4/Qtv.jpg", Quran TV
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",TEN 4 T1
-https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten4_hd.m3u8
+#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",TEN 4 Telugu
+https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1795705712~acl=/*~id=68315914508524846040988993985504~hmac=fa27e6769fa8454e02f243807cfae2a9aafa2552e7b838c2d48007128c922b59
 
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",TEN 4 T2
-https://matcheslinkz.pages.dev/m3u8?url=https://dash-manifest-bridge.lovable.app/m3u8/proxy?url=https://wild-hat-3217.valverdeae7.workers.dev/sonysports4telugu.m3u8
-
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",TEN 4 T3
-https://matcheslinkz.pages.dev/m3u8?url=https://wild-hat-3217.valverdeae7.workers.dev/sonysports4telugu.m3u8
-
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",TEN 4 T4
-https://dash-manifest-bridge.lovable.app/m3u8/proxy?url=https://wild-hat-3217.valverdeae7.workers.dev/sonysports4telugu.m3u8
-
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",TEN 4 T5
+#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",Sony TEN 4
 https://wild-hat-3217.valverdeae7.workers.dev/sonysports4telugu.m3u8
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://i.ibb.co/S7DFSnzK/cricbuzz.png",Cricbuzz TV
