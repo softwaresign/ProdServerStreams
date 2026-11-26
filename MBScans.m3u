@@ -19,7 +19,8 @@ https://002.cdnplayer.eu/live/csstream8/chunklist.m3u8?vidictid=207819290493&id=
 
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://i.ibb.co/93pTGxp1/Willow-Sports.jpg",Willow Sports
-https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
+#https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
+https://sonucdn-v5.pages.dev/channel/all#https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/cb543d1e786c648b98d43e63d8ef44a4f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7357db80148b61299bce8c37683f03409a5e5afba358b1ebe55a47dc6ea7b54855c67a16e09f43c8821da6d2dd09985ed023f2119f94f5dad0448283f32393688aa2d675581fb0ae3bf6e053b2d39b1b56f61309756e9e623ef1842a1d954e42269597673d498d74fd882d807224ba42f72727bea719c82b959b2b82a4b3de500b51cea2033475f2b5f1d8b95d47cc5278671279f325b98f09c894f0f81d170b72fcdcd81d858c3e99ba2884a06827f5a1fb4ab692a88ae3bc8c05c96b9a87bcaf344c4a6c1311c67396da3c8b678d23e8f91a2f0a191fed820390cf997f20724383b75bd63812ad94ded08840689c205371c054f477492cc03d6779a50afc993763c066298d2732f65d7ad117a9f67cbbf795b54608b4d8c650f620bae65d9ca554db18563335bafc2850525f3d81be146a1e4d8314b49d9a9b346366cbf8c2f9cc5642771a1f400386e7a73ddbb9c9271919d64064075015049d10d979d56110e04f26a25f1a6fbfeefc638c8e0103c5f8321398c35270/9/1280x720_3000140/index.m3u8
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://i.ibb.co/xSRCH2Bd/Willow-By-Cric-Buzz.jpg",Willow By Cricbuzz
 #http://27.124.71.27/Willow_Extra/index.m3u8
@@ -31,6 +32,9 @@ http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/324773.ts
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://tvguidetonight.co.uk/wp-content/uploads/2020/06/sky-cricket.png", Sony Live Events
 https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2611/HIN/master.m3u8?hdnea=exp=1795727200~acl=/*~id=97593208092865494943266882360490~hmac=992f6268dcdbb8b03285e752bf39b0bf40f8effb5645850379d2887d9ed7a6bf
+
+#EXTINF:-1 group-title="sports" tvg-logo="https://tvguidetonight.co.uk/wp-content/uploads/2020/06/sky-cricket.png", Prime Events
+https://sonucdn-v5.pages.dev/channel/prime
 
 #EXTINF:-1, group-title="sports" tvg-logo="https://i.ibb.co/DfTzMxjJ/star-sports-2-hd-logo.png",Star Sports 2
 https://real-vk.proxy.nellaiiptv.com/SDMEDIA/tracks-v1a1/mono.m3u8
@@ -44,7 +48,8 @@ https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/hdntl=exp=1795745199~acl=%2f*
 https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten2_hd.m3u8
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png",SONY TEN 3 HINDI HD
-https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten3_hd.m3u8
+#https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten3_hd.m3u8
+https://sonucdn-v5.pages.dev/channel/ten3
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",SONY TEN 4 TELUGU
 #https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten4_hd.m3u8
