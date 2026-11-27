@@ -8,19 +8,25 @@ https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
 #EXTINF:-1 group-title="islamic" tvg-logo="https://i.ibb.co/JW4BzGV4/Qtv.jpg", Quran TV
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",TEN 4 Telugu
-https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1795705712~acl=/*~id=68315914508524846040988993985504~hmac=fa27e6769fa8454e02f243807cfae2a9aafa2552e7b838c2d48007128c922b59
+#EXTINF:-1 group-title="Telugu" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png", Zee One English
+https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8
 
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",Sony TEN 4
+#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png",Sony Ten 3 Hindi
+https://r2.amml.in/sony-ten-3-hd/live.m3u8
+
+#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",Sony TEN 4 Telugu
 https://wild-hat-3217.valverdeae7.workers.dev/sonysports4telugu.m3u8
 
-#EXTINF:-1 group-title="sports" tvg-logo="https://i.ibb.co/S7DFSnzK/cricbuzz.png",Cricbuzz TV
-https://002.cdnplayer.eu/live/csstream8/chunklist.m3u8?vidictid=207819290493&id=1008&pk=437760b8836fecc7efb5f90c93ca191073d7029c1fe0904d16cb8d232db198624251b1888cb7bdcc9ddcf8cf3601027ac746d1a04e0c70819f74cb6ba547338f
+#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",SONY TEN 4 TELUGU
+#https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten4_hd.m3u8
+https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/hdntl=exp=1795804831~acl=%2f*~id=03511257821444669066188322389083~data=hdntl~hmac=5702e89a8db329a223f33d623259de21e227c6bbf2de946453aacdb70f1a2484/master_3500.m3u8?aka_me_session_id=AAAAAAAAAACfzglrAAAAAL1mYpHYs1s+kyK1YDQwGrv3piYd2t6hvLNsniZqw+6wPAPS2IfbULtvZp4x1%2fhQCwK0viCqthNP&aka_media_format_type=hls
 
+#EXTINF:-1, group-title="sports" tvg-logo="https://i.ibb.co/DfTzMxjJ/star-sports-2-hd-logo.png",Star Sports 2
+https://real-vk.proxy.nellaiiptv.com/SDMEDIA/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://i.ibb.co/93pTGxp1/Willow-Sports.jpg",Willow Sports
 #https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
-https://sonucdn-v5.pages.dev/channel/all#https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/cb543d1e786c648b98d43e63d8ef44a4f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7357db80148b61299bce8c37683f03409a5e5afba358b1ebe55a47dc6ea7b54855c67a16e09f43c8821da6d2dd09985ed023f2119f94f5dad0448283f32393688aa2d675581fb0ae3bf6e053b2d39b1b56f61309756e9e623ef1842a1d954e42269597673d498d74fd882d807224ba42f72727bea719c82b959b2b82a4b3de500b51cea2033475f2b5f1d8b95d47cc5278671279f325b98f09c894f0f81d170b72fcdcd81d858c3e99ba2884a06827f5a1fb4ab692a88ae3bc8c05c96b9a87bcaf344c4a6c1311c67396da3c8b678d23e8f91a2f0a191fed820390cf997f20724383b75bd63812ad94ded08840689c205371c054f477492cc03d6779a50afc993763c066298d2732f65d7ad117a9f67cbbf795b54608b4d8c650f620bae65d9ca554db18563335bafc2850525f3d81be146a1e4d8314b49d9a9b346366cbf8c2f9cc5642771a1f400386e7a73ddbb9c9271919d64064075015049d10d979d56110e04f26a25f1a6fbfeefc638c8e0103c5f8321398c35270/9/1280x720_3000140/index.m3u8
+https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/cb543d1e786c648b98d43e63d8ef44a4f9591fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87eb141453c5728cfffe729a2c05616b7db083429b56a062a866a68ac39437ed0e21f48a238b6720a5aa82a66443d80b846ac7357db80148b61299bce8c37683f03409a5e5afba358b1ebe55a47dc6ea7b54855c67a16e09f43c8821da6d2dd09985ed023f2119f94f5dad0448283f32393688aa2d675581fb0ae3bf6e053b2d39b1b56f61309756e9e623ef1842a1d954e42269597673d498d74fd882d807224ba42f72727bea719c82b959b2b82a4b3de500b51cea2033475f2b5f1d8b95d47cc5278671279f325b98f09c894f0f81d170b72fcdcd81d858c3e99ba2884a06827f5a1fb4ab692a88ae3bc8c05c96b9a87bcaf344c4a6c1311c67396da3c8b678d23e8f91a2f0a191fed820390cf997f20724383b75bd63812ad94ded08840689c205371c054f477492cc03d6779a50afc993763c066298d2732f65d7ad117a9f67cbbf795b54608b4d8c650f620bae65d9ca554db18563335bafc2850525f3d81be146a1e4d8314b49d9a9b346366cbf8c2f9cc5642771a1f400386e7a73ddbb9c9271919d64064075015049d10d979d56110e04f26a25f1a6fbfeefc638c8e0103c5f8321398c35270/9/1280x720_3000140/index.m3u8
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://i.ibb.co/xSRCH2Bd/Willow-By-Cric-Buzz.jpg",Willow By Cricbuzz
 #http://27.124.71.27/Willow_Extra/index.m3u8
@@ -30,48 +36,32 @@ http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/324776.ts
 #http://nkhwvlfz.ottclub.xyz/iptv/MHG766HMYBABXR/7343/index.m3u8
 http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/324773.ts
 
-#EXTINF:-1 group-title="sports" tvg-logo="https://tvguidetonight.co.uk/wp-content/uploads/2020/06/sky-cricket.png", Sony Live Events
-https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2611/HIN/master.m3u8?hdnea=exp=1795727200~acl=/*~id=97593208092865494943266882360490~hmac=992f6268dcdbb8b03285e752bf39b0bf40f8effb5645850379d2887d9ed7a6bf
-
-#EXTINF:-1 group-title="sports" tvg-logo="https://tvguidetonight.co.uk/wp-content/uploads/2020/06/sky-cricket.png", Prime Events
-https://sonucdn-v5.pages.dev/channel/prime
-
-#EXTINF:-1, group-title="sports" tvg-logo="https://i.ibb.co/DfTzMxjJ/star-sports-2-hd-logo.png",Star Sports 2
-https://real-vk.proxy.nellaiiptv.com/SDMEDIA/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen1_HD_Logo_CLR.png",SONY TEN 1 HD
-#https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten1_hd.m3u8
-https://allrounder-live12.pages.dev/hotstar
-https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/hdntl=exp=1795745199~acl=%2f*~id=557b924d-7184-4979-aef8-11227d82a27f~data=hdntl~hmac=ecb3e59ef2f7bf4d0523c241a5816992885360da24adea92cdc9014380904e5e/master_3500.m3u8
-
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen2_HD_Logo_CLR.png",SONY TEN 2 HD
-https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten2_hd.m3u8
-
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png",SONY TEN 3 HINDI HD
-#https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten3_hd.m3u8
-https://sonucdn-v5.pages.dev/channel/ten3
-
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",SONY TEN 4 TELUGU
-#https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten4_hd.m3u8
-https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/hdntl=exp=1795804831~acl=%2f*~id=03511257821444669066188322389083~data=hdntl~hmac=5702e89a8db329a223f33d623259de21e227c6bbf2de946453aacdb70f1a2484/master_3500.m3u8?aka_me_session_id=AAAAAAAAAACfzglrAAAAAL1mYpHYs1s+kyK1YDQwGrv3piYd2t6hvLNsniZqw+6wPAPS2IfbULtvZp4x1%2fhQCwK0viCqthNP&aka_media_format_type=hls
-
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen5_HD_Logo_CLR.png",SONY TEN 5 HD
-https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten5_hd.m3u8
-
 #EXTINF:-1 group-title="sports" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",DD Sports
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 
-#EXTINF:-1 group-title="sports" tvg-logo="https://i.ibb.co/4RrrbZmR/1000148802.png",Cricket Gold
-#https://d382r3rgbxdixq.cloudfront.net/scheduler/scheduleMaster/418.m3u8
-https://go.skym3u.dev/live/356521/2132a06a3d3848fb04fc65f67d4e9b1877f490d4e5d81aac671a39a46dde7f1259620213ca4067a3d03c1d48531ec32c0f4ebf6d8df20aa53549087b678f061907f0870bf9187490266ad61ef0d90092d40a30f6551cdcc4eca136a9727d340058e0c6bfc001cc67e92d8c2dc37d9b2a28961d2089c3d2ddbd9bbeb9474243d66ac6ef20457c40b1e771867a902cc9aa639f10f63a264c13.m3u8?s=b3d77a&id=qpwx.m3u
+================Kids Channels==============
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdYDuOawIs57oT6PcXREjNLnVUF58DK9qrsQ&s",Jungle Book
+https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+
+=================Entertainment Channels==========
+#EXTINF:-1 group-title="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Telugu_HD.png", ZEE Telugu
+#https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeetelugu.smil/chunklist_b2628000.m3u8
+
+#EXTINF:-1 group-title="Telugu" tvg-id="1112" group-title="Telugu" tvg-logo="https://i.imgur.com/5c9PVS0.png",Star Maa
+#http://217.20.112.199/maatv/index.m3u8
+#http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693701.ts
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"C+twEv/RMzYIidXVbiDeTQ", "kid":"iA3JRGCvQZe7v0Ohdvs6lQ" } ], "type":"temporary" }
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_TV_HD.png", Gemini TV HD
+#EXTINF:-1 group-title="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_TV_HD.png", Gemini
 https://livestream14.sunnxt.com/e778d9c98488494b9c9b38f9c48b63ec/GeminiTVHDB_IN_index.mpd
 
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Telugu_HD.png", ZEE Telugu
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeetelugu.smil/chunklist_b2628000.m3u8
+#EXTINF:-1 group-title="Telugu" tvg-logo="https://etv-win-image.akamaized.net/etvwin/live/channel/28270/etv-telugu-320x240.jpg", ETV Telugu
+#https://d1rznlx03muoan.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_HD_H264_cloud_in/index.m3u8
+#http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693720.ts
+https://yupplivegcpusa.yuppcdn.net/100823/etvhd_2500/chunklist_b1928000.m3u8
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -81,53 +71,17 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeetelugu.smil/chunklist_b2628
 #https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinemalu/default/manifest.mpd
 http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693689.ts
 
-#EXTINF:-1 tvg-id="Tollytv" tvg-chno="1812" tvg-name="Tolly TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/tolly-1773786489879.jpg" group-title="Movies",Tolly TV
-https://go.skym3u.dev/live/356521/28afdad9bddd72e6571d2a4d01565a34aaec4d026baabe599ca4753d810722db03c784397f876ad24f5b49d66d7c64f50503d261b64cb5dfb917862f1ce37927570b55a92548c3c8f75db8a75c866d9c9ed74a51b234a1e1a0e27fb43c208d50243e59c267fe61274b8e3541e6594e15a2c0d3a89b912053ed5cbf4ef75dc2d909e7bfad4dada8f3126198053c5f114210448814630a212eac31f7e64f60aaf50b1f7857be7c0921ee726b25074fc9d74dcb13930de703459dc91cf6e2581e3289492c2f02b4d5a521a4311b2f08ce30c589805e39bbe857de4876c22de8f55c320a008aa9010640cdadbf45e4f23a15c503c1fbe184f2783eae60226c274a098dea30e4453b94c76f5a7971728af43c0ab51ac5e54fc124857809341c1edaec385ad713b546b5a2e71271ddab023d52c8c8076691344885f40db9cd45bc994e8f3c67cc0a07c6ec45d365626653aa358ae7ea85840520ca4bb9a60828e309ca4fc2b854ba62d689bebab8a5d0e1c8eec85fdf16f0da71f2bc019c80b094bc923505e72b34902b0a8b53df0a3b514b2e31d2e2953dee2c3e0b9c3a38c49bd124074dc7fe74ebf2066495dcf845af861a41133b30ca5a6bdc36d848cd7c3123a6c36b5a4d2d22d4f98d9aa90cf056cceedf86a19a1d37bc0f78c48fceafd2d2d638.m3u8?s=b3d77a&id=qpwx.m3u
-
 #EXTINF:-1 group-title="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Telugu_HD.png", ZEE Telugu
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"HOXNdaatRKOKfRuNuvnDMA","k":"ZX_I59UzRWywZE_gNFiksg"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36
 #https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeetelgu/default/manifest.mpd
 
-#EXTINF:-1 group-title="Telugu" tvg-id="1112" group-title="Telugu" tvg-logo="https://i.imgur.com/5c9PVS0.png",Star Maa
-#http://217.20.112.199/maatv/index.m3u8
-#http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693701.ts
-#https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8
-
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-maa.png",Star Maa HD
-https://go.skym3u.dev/live/356521/40d9d4429e163bd48f89426f0f2e3a3a9991213d7b88bc34fd9f03b18fbde212ac8940f275a8d277307f2da020a933ce8c395a50c262d6a02e86ae43da19da5727f4170c8bdbd0ee42ecc01b5167f589128c6e720331c6fa6f6ef50de05643e7b7362d1659033abe4f9756a5e0b1d22c3671d50e.m3u8?s=c4ac48&id=kgpz.m3u
 
 #EXTINF:-1 group-title="Telugu" tvg-id="StarMaaMovies.in@SD" tvg-logo="https://i.imgur.com/1rRI95N.png" group-title="Movies",Maa Movies
 #https://playlist-alpha-steel.vercel.app/api/play?id=98887
 #http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693700.ts
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/star-maa-movies.png",Star Maa Movies HD
-https://go.skym3u.dev/live/356521/ec04c340888ae7187758ed685dde6337f6916b7c9bdf780640bf9e42a7f3da775276c9fe36c47b95fb4275dd086059c70e3488a3a73321d8091ae118c4a24f883cd4f13b6d1e2dc4cd26375fb5b917f90332187a9b1b067bbcceebd4af7323234d7de0b46ef7be53ad0c73b642d6eb7348ded5720a.m3u8?s=c4ac48&id=kgpz.m3u
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.imgur.com/5c9PVS0.png",Maa Gold
-#http://217.20.112.199/maatv/index.m3u8
-http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693702.ts
-
-#EXTINF:-1 group-title="Telugu" tvg-id="StarMaaMusic.in@SD" tvg-logo="https://i.imgur.com/vxP9L8p.png" group-title="Music",Star Maa Music
-#https://playlist-alpha-steel.vercel.app/api/play?id=57772
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/6vNzRaRK.png", ZEE TELUGU
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1ce5cd75a6ad44a38a7d1b8dbaf9c330:657fc8e7d533456cb0644fe03458a4b2
-#https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeetelgu/default/manifest.mpd
-#http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693692.ts
-
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1ce5cd75a6ad44a38a7d1b8dbaf9c330:657fc8e7d533456cb0644fe03458a4b2
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/9mz93NyS/ztelugu.png", Zee Telugu
-#EXTHTTP:{"cookie":"__hdnea__=st=1767961951~exp=1768048351~acl=/*~hmac=39c7ef4096b2d0e97e95370db9af15efc8b8370627b85e03a8adff57b97fd572"}
-#https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeetelgu/default/manifest.mpd
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeetelugu.smil/chunklist_b896000.m3u8
-
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0c37231880034787bce9fd3607aa09ea:e063bb30351dac572bac24ed43d304b2
@@ -135,21 +89,25 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeetelugu.smil/chunklist_b8960
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 ygx/69.1 Safari/537.36
 https://livestream.sunnxt.com/6a59979ff0044fd3b6e0cb85d6f44432/GeminiMoviesB_IN_index.mpd
 
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d27bc072600d431faa7d0c8441a5fb43:3b61f64edc79497d9da31d612a88f8ea
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/FqwzRbrS/zcinemalu.jpg", Zee Cinemalu
-#EXTHTTP:{"cookie":"__hdnea__=st=1767961951~exp=1768048351~acl=/*~hmac=39c7ef4096b2d0e97e95370db9af15efc8b8370627b85e03a8adff57b97fd572"}
-https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinemalu/default/manifest.mpd
+#EXTINF:-1 group-title="Telugu" tvg-logo="https://etv-win-image.akamaized.net/etvwin/live/channel/27931/etv-cinema-320x240.jpg", ETV Cinema HD
+#https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264_cloud_in/index.m3u8
+http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693721.ts
+https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/chunklist_b696000.m3u8
 
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.imgur.com/yOPB7JB.png" group-title="Movies", Studio One
-https://cdn-1.pishow.tv/live/276/master.m3u8
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/7tHzFbth/ZEE-CINEMA-HD.png",ZEE CINEMA HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f56beaac9f124616872c741c9ce4fa4e:5d40a903238f4ad98abbed1877d4e3d1
-*https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinemahd/default/manifest.mpd
-*https://padmaonline.duckdns.org:8088/ZeeCinemaHD/index.m3u8
-http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/694079.ts
+#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"TubcmpnYlNxBsIeNbqInkA", "kid":"diMFZ/PARROn5dEkmrZZgw" } ], "type":"temporary" }
+#EXTINF:-1 group-title="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Music_HD.png", Gemini Music HD
+https://livestream.sunnxt.com/6a6520e446604c6e9840e5bf3a3a7d95/GeminiMusicHDB_IN_index.mpd
+
+#EXTINF:-1, tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Maa_Music.png",Star Maa Music
+http://line.krishkaz.com/live/AdemSarikaya/16A525/1441527.ts
+
+#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.imgur.com/5c9PVS0.png",Maa Gold/Maa Tv
+#http://217.20.112.199/maatv/index.m3u8
+http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693702.ts
+
+#EXTINF:-1 group-title="Telugu" tvg-logo=" ", Tolly Tv
+https://streams2.sofast.tv/ptnr-yupptv/title-tolly-tv-tel_yupptv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/13b5735d-52c3-4be0-853d-e0ec0127e708/dabbe159b8c03e652ae8a015e3294a83/1.m3u8?ads.network_name=yupptv&ads.partner=yupptv
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=96d5157791ea4817a66a419e285a137f:d6d0ad2a9a6cc56e18d7557c7c693a37
@@ -161,48 +119,11 @@ https://livestream.sunnxt.com/a4b4f71a8b4344f3a280e906657a517a/GeminiLifeB_IN_in
 #EXTINF:-1 group-title="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Comedy.png",Gemini Comedy
 https://livestream.sunnxt.com/167c40e9521b470b87b4cf921fd0e146/GeminiComedyB_IN_index.mpd
 
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png", Z One English
-https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://etv-win-image.akamaized.net/etvwin/live/channel/28270/etv-telugu-320x240.jpg", ETV Telugu HD
-#https://d1rznlx03muoan.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_HD_H264_cloud_in/index.m3u8
-http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693720.ts
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://etv-win-image.akamaized.net/etvwin/live/channel/27931/etv-cinema-320x240.jpg", ETV Cinema HD
-#https://d27zlkxhgwrfgo.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264_cloud_in/index.m3u8
-http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693721.ts
-
 #EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/LKLcfk8/1000150599.png", ETV Music
 #https://cc-szivnms4rlah6.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/6173a07b-668b-457c-b6ef-50c58d2b7991/1.m3u8
 
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://etv-win-image.akamaized.net/etvwin/live/channel/89802/etv-plus-320x240.jpg", ETV Plus HD
-https://d2pk5pedkyu2d0.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_PLUS_H264_cloud_in/index.m3u8
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/5hkZ8280/1000150573.png", ETV Abhiruchi
-https://d2tbworamivdmb.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_ABHIRUCHI_H264_cloud-in/index.m3u8
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/SwMX4yLb/1000150593.png", ETV Andhra
-https://d1g35elx8qnif3.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_AP_H264_cloud_in/index.m3u8
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/MxZRmbgQ/1000150603.png", ETV Telangana
-https://dssp63pjfajz9.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_TS_H264_cloud_in/index.m3u8
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/5hxXnn8V/1000150597.png", ETV Josh
-https://cc-uyh1ow5zouoio.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uyh1ow5zouoio/be345488-d68c-4928-ab56-33760e506be5/1.m3u8
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/JVHqWhW/1000150601.png", ETV News
-https://cc-3448kp65yhc5w.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3448kp65yhc5w/e73503ca-8965-4097-96a0-c4ec1a6a1741/2.m3u8
-
-#EXTINF:-1 group-title="Telugu" group-title="Telugu" tvg-logo="https://i.ibb.co/jZvrmhvn/1000150508.png", DD Sapthagiri
-https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
-
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/8nxc28gY/1000150595.png", ETV Comedy
-https://cc-wie8j8y69d2uy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/f2f59ff5-3585-4808-b7df-04f7445a7138/1.m3u8
-
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"TubcmpnYlNxBsIeNbqInkA", "kid":"diMFZ/PARROn5dEkmrZZgw" } ], "type":"temporary" }
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gemini_Music_HD.png", Gemini Music HD
-https://livestream.sunnxt.com/6a6520e446604c6e9840e5bf3a3a7d95/GeminiMusicHDB_IN_index.mpd
+#EXTINF:-1 group-title="Telugu" tvg-logo="", Indywood
+https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/chunks.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=76230567f3c04513a7e5d1249ab65983:4ee6dc9a99d894dc41b0878d6ea22790
@@ -215,66 +136,15 @@ https://livestream.sunnxt.com/6a6520e446604c6e9840e5bf3a3a7d95/GeminiMusicHDB_IN
 #EXTVLCOPT:http-user-agent=plaYtv/7.1.3 (Linux;Android 13) ygx/824.1 ExoPlayerLib/824.0
 https://livestream.sunnxt.com/52b94f70c6e64692b2497f5023b629cd/GeminiMusicB_IN_index.mpd
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/KcbN6PnB/ZOOM.png" , ZOOM
-https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/dc/B4U_Music_logo_2014.png/revision/latest?cb=20240608155112",B4U MUSIC
-https://amg00877-b4unew-amg00877c3-xiaomi-in-5474.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00877-b4unetworkeuropefast-b4umusic-xiaomiin/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/11112553419xm___384x512.webp", 9XM
-https://wiselp.wiseplayout.com/9XM/master.m3u8
+#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/7tHzFbth/ZEE-CINEMA-HD.png",ZEE CINEMA HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f56beaac9f124616872c741c9ce4fa4e:5d40a903238f4ad98abbed1877d4e3d1
+*https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinemahd/default/manifest.mpd
+*https://padmaonline.duckdns.org:8088/ZeeCinemaHD/index.m3u8
+http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/694079.ts
 
 #EXTINF:-1, tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3f/Joo_Music.png",Joo Music
 https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Music_India.png",Music India
-https://cdn-2.pishow.tv/live/226/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png",YRF Music
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png",Zoom
-https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://allaboutentertainment786055931.files.wordpress.com/2018/01/mtvbeats.png" group-title="Hindi Music",Mtv Beats
-https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/KcbN6PnB/ZOOM.png" group-title="Hindi Music",ZOOM
-#https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/zoomin.stream/playlist.m3u8
-#https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/zoom-tv/master.m3u8
-https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/dc/B4U_Music_logo_2014.png/revision/latest?cb=20240608155112" group-title="Hindi Music",B4U MUSIC HD
-#https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/4598c408-0e38-488c-9b64-fc845d1ea2b6/1.m3u8
-#https://cdnb4u.wiseplayout.com/B4U_Music/master.m3u8
-https://amg00877-b4unew-amg00877c3-xiaomi-in-5474.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00877-b4unetworkeuropefast-b4umusic-xiaomiin/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/7812127779x_jalwa__mob___384x512.webp", 9X JALWA
-https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/18845391659x_JHAKAAS__mob___384x512.webp", 9X JHAKAAS
-https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/14041644189x_Tashan__mob___384x512.webp", 9X TASHAN
-https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/11112553419xm___384x512.webp", 9XM
-https://wiselp.wiseplayout.com/9XM/master.m3u8
-
-================Kids Channels==============
-
-#EXTINF:-1 tvg-id="WOWKidz.in@Telugu" tvg-name="WOW Kidz Telugu" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/wow-kidz-telugu.png" tvg-chno="566" channel-id="WOWKidz.in@Telugu" tvg-country="IN" tvg-language="tel" group-title="Kids",WOW Kidz Telugu
-https://go.skym3u.dev/live/356521/fa3e74fbe63ac0ff103a2b76390edbfff090dcca545062d990b4adb9b7b8e876ba8d45c5ed24ac7ffca170a0f7a9fe4d1b15db0a295718829cded09d23f60866dde1e5f8253c74da124a91d42da005ebe573b2c9d5a6e6c45ac2fdc6a91040479d3b5c0c6071d103454be7de76008f372c1af9322a8618420e2d1d8cd5cceb08098041d54372777e364f08f39e1c976d7bbb350c90c7da42f5cf0caf9c1d9610c7541ebe7a76a064c8636e8019da596185c57a59c1baff54eb694dbbe7e429d492a208e6d00b3be69d72d0f6675bafe55cb4a455bfef50887233f8.m3u8?s=c4ac48&id=kgpz.m3u
-
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdYDuOawIs57oT6PcXREjNLnVUF58DK9qrsQ&s",Jungle Book
-https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/9mGvxyVJ/1000148075.png", Motu Patlu
-https://live20.bozztv.com/giatvplayout7/giatv-209622/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mF0S3SsL/1000160635.png",4K Travel TV
-https://streams2.sofast.tv/sofastplayout/33c31ac4-51fa-46ae-afd0-0d1fe5e60a80_0_HLS/master.m3u8
 
 ==========================News Channels================
 
@@ -287,52 +157,45 @@ https://amg01448-samsungin-cnnnow-samsungin-4npqg.amagi.tv/playlist/amg01448-sam
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ppcjnzr/1000150676.png", TV9 News
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/MDRMCfMF/1000148271.png", 6TV
-https://cdn-1.pishow.tv/live/232/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/hR659PQc/1000148257.png",10 Tv
-https://cdn-1.pishow.tv/live/391/master.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/LXHFSx94/1000151620.png", V6 News
 https://medtaor.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/plives/140622/v6news/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/s93kCDDH/1000153242.png",I News
-https://cdn-1.pishow.tv/live/411/master.m3u8
+#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/JVHqWhW/1000150601.png", ETV News
+#https://cc-3448kp65yhc5w.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3448kp65yhc5w/e73503ca-8965-4097-96a0-c4ec1a6a1741/2.m3u8
+https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist854x480_3ijewnjf.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/yFmqvdDZ/1000153240.png", HMTV
-https://cdn-1.pishow.tv/live/280/master.m3u8
+#EXTINF:-1 group-title="Telugu" group-title="Telugu" tvg-logo="https://i.ibb.co/jZvrmhvn/1000150508.png", DD Sapthagiri
+https://d2lk5u59tns74c.cloudfront.net/out/v1/26e915d6d12b4a06822c5e33c088ed56/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Jwwd03Px/1000159436.png", 99 TV
-https://cdn-1.pishow.tv/live/1211/master.m3u8
+============================Hindi Music ==========================
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/pBspMJdd/1000159737.png", Andhra Jothi
-https://cdn-1.pishow.tv/live/407/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/KcbN6PnB/ZOOM.png" , ZOOM
+https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-chno="1822" tvg-name="Sakshi TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/SAKSHI-1761663596777.jpg" group-title="News",Sakshi TV
-https://go.skym3u.dev/live/356521/555121606ed6c2aecefde6bf9ae0862bd650f1906ba9721af822f02000ac86cec1eca6949d486ee908cd2da9da8ba039c4ed2899e05292f0816561f2120fc3e477189b68ffedb448ef98b4e9.m3u8?s=b3d77a&id=qpwx.m3u
+#EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/11112553419xm___384x512.webp", 9XM
+https://wiselp.wiseplayout.com/9XM/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://buddytv.netlify.app/img/no-logo.png",YRF Music
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZOOM/images/LOGO_HD/image.png",Zoom
+https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/KcbN6PnB/ZOOM.png" group-title="Hindi Music",ZOOM
+#https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/zoomin.stream/playlist.m3u8
+#https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/zoom-tv/master.m3u8
+https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/7812127779x_jalwa__mob___384x512.webp", 9X JALWA
+https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/18845391659x_JHAKAAS__mob___384x512.webp", 9X JHAKAAS
+https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://prodcdn1.wavespb.com/shows/poster_url/14041644189x_Tashan__mob___384x512.webp", 9X TASHAN
+https://wiselp.wiseplayout.com/9X_Tashan/master.m3u8
 
 =================Other Channels=============================
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Action.png" group-title="Indian",ZEE ACTION
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"PD6NAln3SPGDD3E6dpdg5w","kid":"nXoZF+4yRNGYGTzdH/H+rg"}],"type":"temporary"}
-https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeeaction/default/main.mpd
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/EqDlflgi.png" group-title="Indian",ZEE BOLLYWOOD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e61523260c614746b25b9a5523fe9a39:72ddbf37f76f49acbb8e140e7279e7a1
-https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeebollywood/default/manifest.mpd
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/diYkUOnX.png" group-title="Indian", ZEE ANOML CINEMA
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=812411cba8bc42c79eb2b19cd78ad3f3:468a0b8d3d5d42d8a5c41bb875390a74
-https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeeanmolcinema/default/manifest.mpd
-
-#EXTINF:-1 tvg-logo="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/VGfIqjrc.png", ZEE TALKIES
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f081f32756374c3d8265e1a1e029614e:356a3a6d8ce34d49a84ad464b20b1a3e
-https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeetalkies/default/manifest.mpd
-
 #EXTINF:-1 tvg-logo="https://s3.aynaott.com/storage/13c04e44967d653c70eac9670b47fa5d" ,Adventure Earth
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
 
