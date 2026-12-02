@@ -11,15 +11,24 @@ https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Telugu" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png", Zee One English
 https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8
 
+#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png",Sony Ten 1
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
+
+#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png",Sony Ten 2
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
+
 #EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png",Sony Ten 3 Hindi
-https://r2.amml.in/sony-ten-3-hd/live.m3u8
+http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98863.ts
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",Sony TEN 4 Telugu
 https://wild-hat-3217.valverdeae7.workers.dev/sonysports4telugu.m3u8
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_4_Telugu.png",SONY TEN 4 TELUGU
 #https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten4_hd.m3u8
-https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/hdntl=exp=1795804831~acl=%2f*~id=03511257821444669066188322389083~data=hdntl~hmac=5702e89a8db329a223f33d623259de21e227c6bbf2de946453aacdb70f1a2484/master_3500.m3u8?aka_me_session_id=AAAAAAAAAACfzglrAAAAAL1mYpHYs1s+kyK1YDQwGrv3piYd2t6hvLNsniZqw+6wPAPS2IfbULtvZp4x1%2fhQCwK0viCqthNP&aka_media_format_type=hls
+#https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/hdntl=exp=1795804831~acl=%2f*~id=03511257821444669066188322389083~data=hdntl~hmac=5702e89a8db329a223f33d623259de21e227c6bbf2de946453aacdb70f1a2484/master_3500.m3u8?aka_me_session_id=AAAAAAAAAACfzglrAAAAAL1mYpHYs1s+kyK1YDQwGrv3piYd2t6hvLNsniZqw+6wPAPS2IfbULtvZp4x1%2fhQCwK0viCqthNP&aka_media_format_type=hls
+
+#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png",Sony Ten 5
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 
 #EXTINF:-1, group-title="sports" tvg-logo="https://i.ibb.co/DfTzMxjJ/star-sports-2-hd-logo.png",Star Sports 2
 https://real-vk.proxy.nellaiiptv.com/SDMEDIA/tracks-v1a1/mono.m3u8
@@ -102,7 +111,7 @@ https://livestream.sunnxt.com/6a6520e446604c6e9840e5bf3a3a7d95/GeminiMusicHDB_IN
 #EXTINF:-1, tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Maa_Music.png",Star Maa Music
 http://line.krishkaz.com/live/AdemSarikaya/16A525/1441527.ts
 
-#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.imgur.com/5c9PVS0.png",Maa Gold/Maa Tv
+#EXTINF:-1 group-title="Telugu" tvg-logo="https://i.imgur.com/5c9PVS0.png",Maa Gold
 #http://217.20.112.199/maatv/index.m3u8
 http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693702.ts
 
