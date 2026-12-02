@@ -11,10 +11,10 @@ https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Telugu" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png", Zee One English
 https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8
 
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png",Sony Ten 1
+#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen1_HD_Logo_CLR.png",Sony Ten 1
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png",Sony Ten 2
+#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen2_HD_Logo_CLR.png",Sony Ten 2
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q.m3u8
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png",Sony Ten 3 Hindi
@@ -27,7 +27,7 @@ https://wild-hat-3217.valverdeae7.workers.dev/sonysports4telugu.m3u8
 #https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_ten4_hd.m3u8
 #https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/hdntl=exp=1795804831~acl=%2f*~id=03511257821444669066188322389083~data=hdntl~hmac=5702e89a8db329a223f33d623259de21e227c6bbf2de946453aacdb70f1a2484/master_3500.m3u8?aka_me_session_id=AAAAAAAAAACfzglrAAAAAL1mYpHYs1s+kyK1YDQwGrv3piYd2t6hvLNsniZqw+6wPAPS2IfbULtvZp4x1%2fhQCwK0viCqthNP&aka_media_format_type=hls
 
-#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/Sony_Sports_Ten_3_Hindi_HD.png",Sony Ten 5
+#EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen5_HD_Logo_CLR.png",Sony Ten 5
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z.m3u8
 
 #EXTINF:-1, group-title="sports" tvg-logo="https://i.ibb.co/DfTzMxjJ/star-sports-2-hd-logo.png",Star Sports 2
