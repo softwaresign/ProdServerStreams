@@ -1,10 +1,10 @@
 #EXTM3U
 #https://github.com/yuvraj824/zee5
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74", 12th Fail (2023)
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",12th Fail (2023)
 https://www.googleapis.com/drive/v3/files/1QsXfqOUEzs3ZpvmTHH5D6rGYB1I3Oyqj?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
 
-#EXTINF:-1 tvg-logo="https://t3.ftcdn.net/jpg/03/24/30/24/360_F_324302474_PPtpdsBgyhJjxCaWXDwrOzdlYRlPmIh2.jpg", Movie_Name2 (Year)
-https://www.googleapis.com/drive/v3/files/
+#EXTINF:-1 tvg-logo="https://content.tupaki.com/en/feeds/2025/10/18/983599-k-ramp.webp",K-Ramp (2025)
+https://www.googleapis.com/drive/v3/files/1jr6jpAIKq4bULsRaEpVQT4gYNohF-VCO?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
 
 #EXTINF:-1 tvg-logo="https://t3.ftcdn.net/jpg/03/24/30/24/360_F_324302474_PPtpdsBgyhJjxCaWXDwrOzdlYRlPmIh2.jpg", Movie_Name3 (Year)
 https://www.googleapis.com/drive/v3/files/
