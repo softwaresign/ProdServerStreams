@@ -41,7 +41,11 @@ https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://i.ibb.co/xSRCH2Bd/Willow-By-Cric-Buzz.jpg",Willow By Cricbuzz
 #http://27.124.71.27/Willow_Extra/index.m3u8
-http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/324776.ts
+#http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/324776.ts
+https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102512&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7058af1b60fb3bcfd7f687bf5b7866aa
+
+#EXTINF:-1 group-title="sports" tvg-logo="https://i.ibb.co/xSRCH2Bd/Willow-By-Cric-Buzz.jpg",Willow By Cricbuzz 2
+https://tvsen5.aynaott.com/willowhd/index.m3u8?e=1784102658&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a9cdf8d7d3bacb7c8aea83611a6c3906
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://tvguidetonight.co.uk/wp-content/uploads/2020/06/sky-cricket.png", Sky Sports Cricket
 #http://nkhwvlfz.ottclub.xyz/iptv/MHG766HMYBABXR/7343/index.m3u8
