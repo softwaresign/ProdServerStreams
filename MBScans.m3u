@@ -37,7 +37,8 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z_720/index.m3u8
 
 
 #EXTINF:-1, group-title="sports" tvg-logo="https://i.ibb.co/DfTzMxjJ/star-sports-2-hd-logo.png",Star Sports 2
-https://real-vk.proxy.nellaiiptv.com/SDMEDIA/tracks-v1a1/mono.m3u8
+#https://real-vk.proxy.nellaiiptv.com/SDMEDIA/tracks-v1a1/mono.m3u8
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/dash/Star_Sports2_Telugu_HD_BTS-video=3928400-1078293052517.dash?__hdnea__=st=1797154814~exp=1797176414~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=b27507733d7ea57ddefda93633a4b5ee4a7e9d75ff218fecb5bf5548dc7b9a6e
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://i.ibb.co/93pTGxp1/Willow-Sports.jpg",Willow Sports
 https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
