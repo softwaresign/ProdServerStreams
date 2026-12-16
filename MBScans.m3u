@@ -13,6 +13,10 @@ https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
 #https://84b35cae.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1jaF9aZWVPbmVfSExT/3dd4b21c-022b-4a23-bc5a-7095a81ffade/0.m3u8
 https://84b35cae.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1jaF9aZWVPbmVfSExT/86500923-bc66-42ab-8967-7896a4f0367e/2.m3u8
 
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides.xml.gz"
+#EXTINF:-1 tvg-id="" tvg-name="Star Sports 1 Telugu HD" tvg-logo="https://i.ibb.co/sdXR87MD/Star-Sports-1-Telugu-HD.webp" group-title="Sports",Star Sports 1 Telugu
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_BTS/output/index.mpd?__hdnea__=st=1797408749~exp=1797430349~acl=/*~hmac=16389946ad08bfed63b160f7f20e8be2fcd9fd718c83175796c497205bf70187&xxx=%7Ccookie=__hdnea__=st=1797408749~exp=1797430349~acl=/*~hmac=16389946ad08bfed63b160f7f20e8be2fcd9fd718c83175796c497205bf70187
+
 #EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen1_HD_Logo_CLR.png",Sony Ten 1
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
 
