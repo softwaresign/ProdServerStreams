@@ -1,54 +1,31 @@
 #EXTM3U
 #https://github.com/yuvraj824/zee5
-===================v1 files============
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",one 12th Fail (2023)
-https://www.googleapis.com/drive/v1/files/1QsXfqOUEzs3ZpvmTHH5D6rGYB1I3Oyqj?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
-===================v2 files============
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",two 12th Fail (2023)
+===================v2 files link working============
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",12th Fail (2023)
 https://www.googleapis.com/drive/v2/files/1QsXfqOUEzs3ZpvmTHH5D6rGYB1I3Oyqj?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
 ===================v3 files============
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",three 12th Fail (2023)
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",12th Fail (2023)
 https://www.googleapis.com/drive/v3/files/1QsXfqOUEzs3ZpvmTHH5D6rGYB1I3Oyqj?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",three 12th Fail
-https://www.drive.googleapis.com/drive/v3/files/1QsXfqOUEzs3ZpvmTHH5D6rGYB1I3Oyqj?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",12th Fail one
-https://drive.googleapis.com/drive/v3/files/1QsXfqOUEzs3ZpvmTHH5D6rGYB1I3Oyqj?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",12th Fail two
-https://drive.googleapis.com/drive/v2/files/1QsXfqOUEzs3ZpvmTHH5D6rGYB1I3Oyqj?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",12th Fail three
-https://drive.googleapis.com/drive/v1/files/1QsXfqOUEzs3ZpvmTHH5D6rGYB1I3Oyqj?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",three 12th Fail (2023)
-https://www.googleapis.com/drive/v3/files/1QsXfqOUEzs3ZpvmTHH5D6rGYB1I3Oyqj?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
-
-===================v1 files============
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",one 12th Fail (23)
-https://www.googleapis.com/drive/v1/files/1QsXfqOUEzs3ZpvmTHH5D6rGYB1I3Oyqj?alt=media&key=AIzaSyCWzPkGyC33Hspc1fvZtEdH1iPAPByrzxM
 ===================v2 files============
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",two 12th Fail (23)
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",12th Fail (2k23)
 https://www.googleapis.com/drive/v2/files/1QsXfqOUEzs3ZpvmTHH5D6rGYB1I3Oyqj?alt=media&key=AIzaSyCWzPkGyC33Hspc1fvZtEdH1iPAPByrzxM
 ===================v3 files============
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",three 12th Fail (23)
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFCcuwIzm5TQubco5aVQD_KXtZ6Hmt5wJa2kNGeA3jSbNUzZdJRIqds74",12th Fail (2k23)
 https://www.googleapis.com/drive/v3/files/1QsXfqOUEzs3ZpvmTHH5D6rGYB1I3Oyqj?alt=media&key=AIzaSyCWzPkGyC33Hspc1fvZtEdH1iPAPByrzxM
 
-
-#EXTINF:-1 tvg-logo="https://content.tupaki.com/en/feeds/2025/10/18/983599-k-ramp.webp",K-RAMP (2025)
+#EXTINF:-1 tvg-logo="https://content.tupaki.com/en/feeds/2025/10/18/983599-k-ramp.webp",K-RAMP HD (2025)
 https://www.googleapis.com/drive/v3/files/1IuMVr3gr0B7dZ1pGZrFIm8iYO7Rwz-WB?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
 
-#EXTINF:-1 tvg-logo="https://content.tupaki.com/en/feeds/2025/10/18/983599-k-ramp.webp",K-Ramp (2025)
+#EXTINF:-1 tvg-logo="https://content.tupaki.com/en/feeds/2025/10/18/983599-k-ramp.webp",K-Ramp SD (2K25)
 https://www.googleapis.com/drive/v3/files/1jr6jpAIKq4bULsRaEpVQT4gYNohF-VCO?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
 
-#EXTINF:-1 tvg-logo="https://cdn-2.cinemaparadiso.co.uk/2406041227152_l.jpg",Kalki 2829 AD (2024)
+#EXTINF:-1 tvg-logo="https://cdn-2.cinemaparadiso.co.uk/2406041227152_l.jpg",Kalki 2829AD (2024)
 https://www.googleapis.com/drive/v3/files/1_63gWEQN409rDsKojVIQ2fccz61apZ2u?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GQsvBGv3/Sarileru-Nikevvaru-Movie.jpg",Sarileru Neekevvaru (2020)
 https://www.googleapis.com/drive/v3/files/1CFKTa2RkucMXZVJJujglPaBqhgTTASY7?alt=media&key=AIzaSyBzylBq2JK4CfYVQM61DS29ko8pTzIG84E
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/GQsvBGv3/Sarileru-Nikevvaru-Movie.jpg",Sarileru Neekevvaru (2020)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GQsvBGv3/Sarileru-Nikevvaru-Movie.jpg",Sarileru Neekevvaru (2k20)
 https://dn600208.us.archive.org/0/items/pockettvsarileruneekevvaru2020telugu1080phdavcx2644.1gbesubs/Pocket TV - Sarileru Neekevvaru %282020%29%5BTelugu 1080p HD AVC - x264 - 4.1GB - ESubs%5D.mkv
 
 #EXTINF:-1 tvg-logo="https://t3.ftcdn.net/jpg/03/24/30/24/360_F_324302474_PPtpdsBgyhJjxCaWXDwrOzdlYRlPmIh2.jpg", Movie_Name6 (Year)
