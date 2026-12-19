@@ -14,7 +14,8 @@ https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png", Zee One English
 #https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8
 #https://84b35cae.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1jaF9aZWVPbmVfSExT/3dd4b21c-022b-4a23-bc5a-7095a81ffade/0.m3u8
-https://84b35cae.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1jaF9aZWVPbmVfSExT/86500923-bc66-42ab-8967-7896a4f0367e/2.m3u8
+#https://84b35cae.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1jaF9aZWVPbmVfSExT/86500923-bc66-42ab-8967-7896a4f0367e/2.m3u8
+https://84b35cae.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1jaF9aZWVPbmVfSExT/e9b75d1a-70a7-42cb-975d-1ee10bbf9636/2.m3u8?ads.wurl_channel=1547&ads.wurl_name=ZeeOne&ads.coppa=0&ads.psid=%7BPSID%7D&ads.targetopt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D
 
 #EXTINF:-1 tvg-logo="https://www.freeview.co.uk/sites/default/files/styles/255_wide/public/2023-09/GREAT-Christmas-logo.png",Great! Romance TV
 https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8
