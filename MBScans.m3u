@@ -1,4 +1,5 @@
 #EXTM3U
+#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides.xml.gz"
 #EXTINF:-1 group-title="islamic" tvg-logo="https://i.ibb.co/598TYnC/20240827-092020.png", PeaceTV Urdu
 https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
 
@@ -33,9 +34,12 @@ https://tvsen3.aynaott.com/Sports1/mono.m3u8
 http://cdn.pishow.tv/live/1569/master.m3u8
 #EXTINF:-1 tvg-logo="",Ten Cricket
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
-#EXTM3U x-tvg-url="https://iptv-org.github.io/epg/guides.xml.gz"
+
 #EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_1_Telugu.png" group-title="Sports",Star Sports 1 Telugu
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_BTS/output/index.mpd?__hdnea__=st=1797408749~exp=1797430349~acl=/*~hmac=16389946ad08bfed63b160f7f20e8be2fcd9fd718c83175796c497205bf70187&xxx=%7Ccookie=__hdnea__=st=1797408749~exp=1797430349~acl=/*~hmac=16389946ad08bfed63b160f7f20e8be2fcd9fd718c83175796c497205bf70187
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd?__hdnea__=st=1798125720~exp=1798147320~acl=/*~hmac=7e9aeb61343d45b200b49faf22401d0ce3d8300ee63ccf69346c2ec483f6e257&xxx=%7Ccookie=__hdnea__=st=1798125720~exp=1798147320~acl=/*~hmac=7e9aeb61343d45b200b49faf22401d0ce3d8300ee63ccf69346c2ec483f6e257
+
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Sports_1_Telugu.png" group-title="Sports",SSports 1 Telugu
+https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd?__hdnea__=st=1798125720~exp=1798147320~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=7e9aeb61343d45b200b49faf22401d0ce3d8300ee63ccf69346c2ec483f6e257&xxx=%7Ccookie=__hdnea__=st=1798125720~exp=1798147320~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=7e9aeb61343d45b200b49faf22401d0ce3d8300ee63ccf69346c2ec483f6e257
 
 #EXTINF:-1 group-title="sports" tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen1_HD_Logo_CLR.png",Sony Ten 1
 https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
