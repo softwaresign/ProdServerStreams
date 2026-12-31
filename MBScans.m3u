@@ -120,7 +120,8 @@ https://yupplivegcpusa.yuppcdn.net/100823/etvhd_2500/chunklist_b1928000.m3u8
 #KODIPROP:inputstream.adaptive.license_key=d27bc072600d431faa7d0c8441a5fb43:3b61f64edc79497d9da31d612a88f8ea
 #EXTINF:-1 group-title="Telugu" tvg-logo="https://i.ibb.co/FqwzRbrS/zcinemalu.jpg", ZEE CINEMALU
 #https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinemalu/default/manifest.mpd
-http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693689.ts
+#http://3serverx.com:80/live/tesfirst5@gmail.com/9667186323/693689.ts
+https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 
 #EXTINF:-1 group-title="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zee_Telugu_HD.png", ZEE Telugu
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
